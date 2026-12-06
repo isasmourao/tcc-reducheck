@@ -1,5 +1,11 @@
 # Estudo de caso — Simplificação 1 do modelo de Verly et al. (2024).
 #
+# ATENÇÃO: esta é a PRIMEIRA versão da configuração, revista uma única vez depois da
+# primeira verificação (Seção 5.1.2 do TCC). Ela dá 7 de 21 itens (33%) e também reprova a
+# simplificação 1. Os resultados do Capítulo 5 (3 de 20 itens, 0 de 8 obrigatórios) e o
+# relatório em relatorios_exemplo/verly_simp1.html vêm da configuração final:
+#     reducheck verificar estudo_de_caso/simp1_criterios_propostos.yaml
+#
 # Rodar a partir da raiz do repositório:
 #     reducheck verificar estudo_de_caso/simp1.yaml
 #
